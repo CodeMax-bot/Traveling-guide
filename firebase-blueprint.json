@@ -1,0 +1,48 @@
+{
+  "entities": {
+    "Trip": {
+      "title": "Trip",
+      "description": "A travel itinerary planned and optimized by the user.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "The unique identifier of the travel itinerary."
+        },
+        "title": {
+          "type": "string",
+          "description": "The name or heading of the trip."
+        },
+        "description": {
+          "type": "string",
+          "description": "A short description or summary of the travel plans."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The local server timestamp when this trip was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "The local server timestamp when this trip was updated."
+        },
+        "userId": {
+          "type": "string",
+          "description": "The creator's unique authentication userId."
+        },
+        "spots": {
+          "type": "array",
+          "description": "An ordered array of tourist attractions, detailed scheduling times, durations, and coordinates."
+        }
+      },
+      "required": ["id", "title", "createdAt", "updatedAt", "userId", "spots"]
+    }
+  },
+  "firestore": {
+    "trips/{tripId}": {
+      "schema": "Trip",
+      "description": "Stores optimized, individual travel itineraries for persistent retrieval across devices."
+    }
+  }
+}

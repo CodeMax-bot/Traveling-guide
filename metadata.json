@@ -1,0 +1,10 @@
+{
+  "name": "Travel Route Optimizer & Offline Map",
+  "description": "An iOS-optimized travel planner that auto-orders tourist spots, imports public Google My Maps/KML, supports offline navigation maps, generates scheduling reminders, and syncs itineraries to the iOS Calendar.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
